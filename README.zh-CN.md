@@ -260,3 +260,7 @@ python -m unittest discover -s tests -v
 ```
 
 测试覆盖全部任务生成器、核心任务独立答案验证、确定性采样、Tokenizer、OOD 配置、模型发现、因果性、训练与评测 CLI、权重自动命名及保存加载。[测试产物说明](tests/artifacts/README.md)记录每种日志的用途。
+
+## 8. 许可证
+
+本项目基于 [MIT 许可证](LICENSE) 发布，版权所有 (c) 2026 DarkSpaceY。

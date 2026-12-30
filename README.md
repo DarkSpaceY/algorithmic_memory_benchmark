@@ -260,3 +260,7 @@ python -m unittest discover -s tests -v
 ```
 
 The suite covers all task generators, independent core-task oracles, stable sampling, tokenizer and OOD configuration, model discovery, causality, training/evaluation CLI, checkpoint naming and round-trip loading. [Test artifacts](tests/artifacts/README.md) describe the recorded run logs.
+
+## 8. License
+
+Released under the [MIT License](LICENSE). Copyright (c) 2026 DarkSpaceY.
