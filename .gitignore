@@ -1,0 +1,27 @@
+# Runtime outputs (keep only directory markers)
+/weights/*
+!/weights/.gitkeep
+/data/*
+!/data/.gitkeep
+/results/*
+!/results/.gitkeep
+
+# Python / build
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+.venv/
+venv/
+
+# Framework and temporary files
+/pymp-*/
+/torchinductor_*/
+*.pt
+*.pth
+*.ckpt
+*.safetensors

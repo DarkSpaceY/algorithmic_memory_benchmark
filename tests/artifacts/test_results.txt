@@ -1,0 +1,22 @@
+test_all_tasks_smoke_and_trace (test_benchmark.BenchmarkTests.test_all_tasks_smoke_and_trace) ... ok
+test_core_oracles (test_benchmark.BenchmarkTests.test_core_oracles) ... ok
+test_dataset_and_ood (test_benchmark.BenchmarkTests.test_dataset_and_ood) ... ok
+test_metrics (test_benchmark.BenchmarkTests.test_metrics) ... ok
+test_registry (test_benchmark.BenchmarkTests.test_registry) ... ok
+test_split_reproducibility_and_balance (test_benchmark.BenchmarkTests.test_split_reproducibility_and_balance) ... ok
+test_tokenizer (test_benchmark.BenchmarkTests.test_tokenizer) ... ok
+test_automatic_weights_and_checkpoint_metadata (test_checkpoints.CheckpointTests.test_automatic_weights_and_checkpoint_metadata) ... ok
+test_names_include_effective_config_and_time (test_checkpoints.CheckpointTests.test_names_include_effective_config_and_time) ... ok
+test_discovery_and_causality (test_models_cli.ModelCLITests.test_discovery_and_causality) ... ok
+test_legacy_transformer_checkpoint (test_models_cli.ModelCLITests.test_legacy_transformer_checkpoint) ... ok
+test_train_evaluate_checkpoints_and_multiple_splits (test_models_cli.ModelCLITests.test_train_evaluate_checkpoints_and_multiple_splits) ... ok
+test_auto_discovery_new_file (test_models_cli.RegistryTests.test_auto_discovery_new_file) ... ok
+test_cli_data_and_help (test_models_cli.RegistryTests.test_cli_data_and_help) ... ok
+test_duplicate_name_rejected (test_models_cli.RegistryTests.test_duplicate_name_rejected) ... ok
+test_loader_model_and_loss (test_torch.TorchTests.test_loader_model_and_loss) ... ok
+test_multiworker_determinism (test_torch.TorchTests.test_multiworker_determinism) ... skipped 'host disallows Unix sockets used by PyTorch multiprocessing'
+
+----------------------------------------------------------------------
+Ran 17 tests in 5.436s
+
+OK (skipped=1)

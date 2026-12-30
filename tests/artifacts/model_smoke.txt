@@ -1,0 +1,133 @@
+CPU smoke test; one training step and two evaluation samples per split.
+gru                      (vocab_size=262, width=64, layers=2, max_context=4096)
+tiny_transformer         (vocab_size=262, width=64, heads=4, layers=2, max_context=4096)
+
+Model: tiny_transformer
+model=tiny_transformer step=1 loss=5.8099 teacher_forced_accuracy=0.0000
+checkpoint=weights/copy__tiny_transformer__smoke-s1-b2-lr0.0003-seed42-d3a5843ffbd5__20261230T021001669404Z.pt
+Automatic checkpoint: weights/copy__tiny_transformer__smoke-s1-b2-lr0.0003-seed42-d3a5843ffbd5__20261230T021001669404Z.pt
+{
+  "model": "tiny_transformer",
+  "model_config": {
+    "vocab_size": 262,
+    "width": 64,
+    "heads": 4,
+    "layers": 2,
+    "max_context": 256
+  },
+  "checkpoint": "weights/copy__tiny_transformer__smoke-s1-b2-lr0.0003-seed42-d3a5843ffbd5__20261230T021001669404Z.pt",
+  "untrained": false,
+  "config": "smoke.json",
+  "seed": 42,
+  "device": "cpu",
+  "max_new_tokens": 4,
+  "splits": {
+    "test": {
+      "tasks": [
+        "copy"
+      ],
+      "dataset_seed": 42,
+      "micro": {
+        "n": 2,
+        "exact_match": 0.0,
+        "token_accuracy": 0.0,
+        "valid_json": 0.0
+      },
+      "macro_exact_match": 0.0,
+      "by_task": {
+        "copy": {
+          "n": 2,
+          "exact_match": 0.0,
+          "token_accuracy": 0.0,
+          "valid_json": 0.0
+        }
+      }
+    },
+    "iid_length": {
+      "tasks": [
+        "copy"
+      ],
+      "dataset_seed": 42,
+      "micro": {
+        "n": 2,
+        "exact_match": 0.0,
+        "token_accuracy": 0.0,
+        "valid_json": 0.0
+      },
+      "macro_exact_match": 0.0,
+      "by_task": {
+        "copy": {
+          "n": 2,
+          "exact_match": 0.0,
+          "token_accuracy": 0.0,
+          "valid_json": 0.0
+        }
+      }
+    }
+  }
+}
+
+Model: gru
+model=gru step=1 loss=5.6222 teacher_forced_accuracy=0.0000
+checkpoint=weights/copy__gru__smoke-s1-b2-lr0.0003-seed42-4fbe2d3ed1b7__20261230T021005234753Z.pt
+Automatic checkpoint: weights/copy__gru__smoke-s1-b2-lr0.0003-seed42-4fbe2d3ed1b7__20261230T021005234753Z.pt
+{
+  "model": "gru",
+  "model_config": {
+    "vocab_size": 262,
+    "width": 64,
+    "layers": 2,
+    "max_context": 256
+  },
+  "checkpoint": "weights/copy__gru__smoke-s1-b2-lr0.0003-seed42-4fbe2d3ed1b7__20261230T021005234753Z.pt",
+  "untrained": false,
+  "config": "smoke.json",
+  "seed": 42,
+  "device": "cpu",
+  "max_new_tokens": 4,
+  "splits": {
+    "test": {
+      "tasks": [
+        "copy"
+      ],
+      "dataset_seed": 42,
+      "micro": {
+        "n": 2,
+        "exact_match": 0.0,
+        "token_accuracy": 0.0,
+        "valid_json": 0.0
+      },
+      "macro_exact_match": 0.0,
+      "by_task": {
+        "copy": {
+          "n": 2,
+          "exact_match": 0.0,
+          "token_accuracy": 0.0,
+          "valid_json": 0.0
+        }
+      }
+    },
+    "iid_length": {
+      "tasks": [
+        "copy"
+      ],
+      "dataset_seed": 42,
+      "micro": {
+        "n": 2,
+        "exact_match": 0.0,
+        "token_accuracy": 0.0,
+        "valid_json": 0.0
+      },
+      "macro_exact_match": 0.0,
+      "by_task": {
+        "copy": {
+          "n": 2,
+          "exact_match": 0.0,
+          "token_accuracy": 0.0,
+          "valid_json": 0.0
+        }
+      }
+    }
+  }
+}
+Smoke run complete; temporary weights are removed on exit.

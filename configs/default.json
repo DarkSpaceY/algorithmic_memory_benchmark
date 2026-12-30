@@ -1,0 +1,113 @@
+{
+  "seed": 42,
+  "tasks": "core",
+  "size_range": [
+    16,
+    128
+  ],
+  "difficulty": {
+    "vocab": 64,
+    "memory": 16,
+    "delay": 32,
+    "noise": 16,
+    "queries": 4,
+    "depth": 3,
+    "updates": 4,
+    "composition": "train"
+  },
+  "return_trace": false,
+  "supervise_trace": false,
+  "max_tokens": 131072,
+  "splits": {
+    "train": {
+      "num_samples": 80000
+    },
+    "validation": {
+      "num_samples": 10000
+    },
+    "test": {
+      "num_samples": 10000
+    },
+    "ood_length": {
+      "num_samples": 1000,
+      "axis": "length",
+      "value": 256
+    },
+    "ood_memory": {
+      "num_samples": 1000,
+      "axis": "memory",
+      "value": 64
+    },
+    "ood_delay": {
+      "num_samples": 1000,
+      "axis": "delay",
+      "value": 512
+    },
+    "ood_noise": {
+      "num_samples": 1000,
+      "axis": "noise",
+      "value": 128
+    },
+    "ood_depth": {
+      "num_samples": 1000,
+      "axis": "depth",
+      "value": 6
+    },
+    "ood_updates": {
+      "num_samples": 1000,
+      "axis": "updates",
+      "value": 32
+    },
+    "ood_composition": {
+      "num_samples": 1000,
+      "axis": "composition",
+      "value": "ood"
+    },
+    "ood_vocab": {
+      "num_samples": 1000,
+      "axis": "vocab",
+      "value": 256
+    },
+    "ood_queries": {
+      "num_samples": 1000,
+      "axis": "queries",
+      "value": 12
+    },
+    "iid_length": {
+      "num_samples": 1000,
+      "cohort": "length"
+    },
+    "iid_memory": {
+      "num_samples": 1000,
+      "cohort": "memory"
+    },
+    "iid_delay": {
+      "num_samples": 1000,
+      "cohort": "delay"
+    },
+    "iid_noise": {
+      "num_samples": 1000,
+      "cohort": "noise"
+    },
+    "iid_depth": {
+      "num_samples": 1000,
+      "cohort": "depth"
+    },
+    "iid_updates": {
+      "num_samples": 1000,
+      "cohort": "updates"
+    },
+    "iid_composition": {
+      "num_samples": 1000,
+      "cohort": "composition"
+    },
+    "iid_vocab": {
+      "num_samples": 1000,
+      "cohort": "vocab"
+    },
+    "iid_queries": {
+      "num_samples": 1000,
+      "cohort": "queries"
+    }
+  }
+}
